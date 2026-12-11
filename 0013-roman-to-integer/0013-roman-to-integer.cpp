@@ -11,15 +11,16 @@ public:
             {'M',1000}
 
         };
-       int res = 0;
-       for(int i = 0;i<s.size();i++){
+      int res = 0;
+      for(int i = 0;i<s.size();i++){
         if(m1[s[i]]<m1[s[i+1]]){
-            res-=m1[s[i]];
+            res-= m1[s[i]];
         }
         else{
             res+= m1[s[i]];
         }
-       }
-return res;
+      }
+
+      return res;
     }
 };
