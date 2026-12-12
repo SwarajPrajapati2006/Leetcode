@@ -12,12 +12,12 @@ public:
            }
         }
 
-        string res = "";
-        while(!st.empty()){
-            res+= st.top();
-            st.pop();
-        }
+        // string res = "";
+        // while(!st.empty()){
+        //     res+= st.top();
+        //     st.pop();
+        // }
 
-        return res.size();
+        return st.size();
     }
 };
