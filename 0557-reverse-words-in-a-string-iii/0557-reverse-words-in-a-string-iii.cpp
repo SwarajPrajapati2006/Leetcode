@@ -5,10 +5,10 @@ public:
 
         for (int i = 0; i < s.length()+1; i++) {
 
-            if (i == s.length() || s[i] == ' ') {
-                reverse(s.begin() + ans, s.begin() + i);
-                ans = i + 1;
-            }
+           if(i==s.length()|| s[i]== ' '){
+            reverse(s.begin()+ans,s.begin()+i);
+            ans =  i+1;
+           }
         }
 
         return s;
